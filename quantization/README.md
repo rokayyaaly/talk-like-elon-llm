@@ -103,3 +103,13 @@ made by Elon Musk.
 
 Model weights are hosted on Hugging Face and
 are not committed to GitHub.
+
+
+## Part 4 - Published Quantized Models
+
+| Model | Format | Size | Hugging Face |
+|---|---|---|---|
+| LFM2.5 1.2B | GGUF Q4_K_M | 731 MB | [Download Model](https://huggingface.co/Yarahossam3077/elon-lfm2.5-1.2b) |
+| Granite 4.1 3B | GGUF Q4_K_M | 2.10 GB | [Download Model](https://huggingface.co/Yarahossam3077/elon-granite-4.1-3b) |
+
+Republished and validated by Yarahossam3077 using GitHub Codespaces, based on the original team-trained models.
