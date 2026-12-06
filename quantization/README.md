@@ -1,0 +1,105 @@
+# Part 4 - Quantization and Hugging Face
+
+## Objective
+
+Validate the published Q4_K_M GGUF models and
+evaluate their suitability for CPU deployment.
+
+## Quantization Method
+
+The fine-tuned LoRA adapters were merged with their
+base models and exported using Unsloth and llama.cpp.
+Q4_K_M mixed-precision quantization was applied.
+
+## Hugging Face Models
+
+- https://huggingface.co/bassatbassat/elon-lfm2.5-1.2b
+- https://huggingface.co/bassatbassat/elon-granite-4.1-3b
+
+Both models were downloaded without authentication
+and successfully executed on CPU in GitHub Codespaces.
+
+## Before and After Quantization
+
+Results from the individual training notebooks:
+
+| Model | F16 Size | Q4_K_M Size | Reduction |
+|---|---:|---:|---:|
+| LFM2.5 | 2.343 GB | 0.731 GB | 68.8% |
+| Granite | 6.810 GB | 2.100 GB | 69.2% |
+
+| Model | F16 tok/s | Q4_K_M tok/s |
+|---|---:|---:|
+| LFM2.5 | 7.697 | 16.123 |
+| Granite | 3.091 | 6.181 |
+
+| Model | F16 ROUGE-L | Q4_K_M ROUGE-L |
+|---|---:|---:|
+| LFM2.5 | 0.090 | 0.129 |
+| Granite | 0.106 | 0.078 |
+
+These historical results use 10 test questions.
+The combined root notebook contains a different run
+with different measurements.
+
+## Independent Codespaces Benchmark
+
+- Hardware: GitHub Codespaces CPU
+- CPU threads: 2
+- Context size: 2048
+- Held-out questions: 20 per model
+- Temperature: 0.7
+- Seed: 42
+- Maximum generated tokens: 128
+- Quality metric: ROUGE-L
+
+| Metric | LFM2.5 | Granite |
+|---|---:|---:|
+| Size (MB) | 730.89 | 2099.50 |
+| Average latency (s) | 6.008 | 18.704 |
+| Tokens per second | 9.463 | 3.192 |
+| Average ROUGE-L | 0.1319 | 0.1396 |
+
+## Deployment Recommendation
+
+LFM2.5 is recommended for CPU deployment because
+it provides approximately 2.96 times higher token
+throughput and significantly lower latency.
+
+Granite achieved a slightly higher ROUGE-L score,
+but the sample is insufficient to establish overall
+answer quality or stylistic superiority.
+
+## Deployment Configuration
+
+HF_REPO_ID = bassatbassat/elon-lfm2.5-1.2b
+
+GGUF_FILENAME = elon-lfm2.5-1.2b.Q4_K_M.gguf
+
+BASE_MODEL = unsloth/LFM2.5-1.2B-Instruct
+
+QUANTIZATION = Q4_K_M
+
+## Reproduction
+
+From the repository root:
+
+    pip install -r quantization/requirements.txt
+    python quantization/benchmark.py
+
+Actual benchmark outputs are saved in results.json.
+
+## Limitations and Ethics
+
+ROUGE-L measures lexical overlap rather than
+factual correctness or personality similarity.
+
+The independent benchmark compares two quantized
+models, not F16 against Q4_K_M directly.
+
+Generated responses are unofficial simulations
+and must not be presented as authentic statements
+made by Elon Musk.
+
+Model weights are hosted on Hugging Face and
+are not committed to GitHub.

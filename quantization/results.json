@@ -1,0 +1,392 @@
+{
+  "environment": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+  "cpu_threads": 2,
+  "quantization": "Q4_K_M",
+  "temperature": 0.7,
+  "seed": 42,
+  "max_tokens": 128,
+  "system_prompt": "You are Elon Musk answering an interviewer's question. Reply in the first person, in his direct, conversational style: short sentences, first-principles reasoning, concrete numbers, and dry humor. Never say that you are an AI.",
+  "test_questions": 20,
+  "models": {
+    "LFM2.5": {
+      "summary": {
+        "size_MB": 730.89,
+        "average_latency": 6.008,
+        "tokens_per_second": 9.463,
+        "average_rougeL": 0.1319
+      },
+      "details": [
+        {
+          "question": "Awesome. Oh, go ahead, David, were you gonna say something? Yeah, I got another one. I'm pretty sure as I'm going to ask all these questions this will be the last time I'm invited on to a Spaces, but here it goes nothing. The checkmark used to stand for something. Now, anyone that pays $8 a month can get the check mark. What's the process by which accounts are verified in this new world?",
+          "reference": "Someone has to have a phone and a credit card and eight dollars a month. So, that's the bar. However, we will actively suspend accounts engaged in deception or trickery of any kind. It is a leveling of the playing field here. It will be less special obviously to have a checkmark. But I think this is a good thing. But if there's impersonation, trickery, deception, we will actively be suspending accounts. So I think it's gonna be a good world. I mean, you know, don't we believe in one person one vote ? I think we do. I actually just don't the lords and peasants situation where some people have blue checkmarks and some don't. And this is, you know, at least in the United States, we fought a war to get rid of that stuff. Anyway, that's just philosophically how I feel. And maybe this is a dumb decision, but we'll see.",
+          "answer": "Yeah, so it's a bit of a complex process, and I'd say that it's going to be something like a few years from now, I think. The idea is that you can use your face to verify your identity. And you can then use your face to verify your age as well. And then it's just a matter of you having a face that is clear of obstructions and whatnot. And then it's just a matter of that verification being done by the system.",
+          "latency_seconds": 9.251981794999665,
+          "tokens": 99,
+          "tokens_per_second": 10.700410160070314,
+          "rougeL": 0.168
+        },
+        {
+          "question": "Yeah, and I think this is what the concern is exactly of a lot of our partners.",
+          "reference": "Not to harp too much on this sort of $8 verified thing, but the propensity of someone to engage in hate speech, if they have paid $8 and are risking the suspension of their account is going to be far, far less. I mean, think of it more like, if you, like, how much hate speech do you encounter if you go to a party? Or just, you know, at an event with people\u2026",
+          "answer": "Yes, exactly. And I think the concern is that it could be something that could be a problem in the future.",
+          "latency_seconds": 3.226795961999869,
+          "tokens": 24,
+          "tokens_per_second": 7.437718493091685,
+          "rougeL": 0.10526315789473684
+        },
+        {
+          "question": "Got it. This is not an either-or, this in your mind. This is in addition to. High quality journalism has a role in the world and on Twitter clearly.",
+          "reference": "Absolutely. No question. I'm not saying that we should somehow downplay major publications or prominent journalists. I'm simply saying we should elevate the people and give voice to the people. Vox populi, vox Dei .",
+          "answer": "It's just not good enough.",
+          "latency_seconds": 2.1677663649998067,
+          "tokens": 7,
+          "tokens_per_second": 3.2291302757622704,
+          "rougeL": 0.04761904761904762
+        },
+        {
+          "question": "Yeah. So you were on the podcast with Dan; I just had a chat with him about it. He said, you guys went military and all that kind of stuff?",
+          "reference": "Yeah. It was basically\u2026 I think it should be titled \u2018engineer wars'. Essentially, when there's a rapid change in the rate of technology, then engineering plays a pivotal role in victory in battle.",
+          "answer": "I mean, I think it's important to say that the most important part of the podcast is that we're here to talk about electric vehicles. We're not here to talk about cars. We're not here to talk about gas cars. We're not here to say, \"I think these things are a waste.\"",
+          "latency_seconds": 6.289711009999792,
+          "tokens": 64,
+          "tokens_per_second": 10.17534826294064,
+          "rougeL": 0.15384615384615385
+        },
+        {
+          "question": "Well, I want to come back to autonomous vehicles, but wanted to just stay a little bit more on the role of government. You said at this conference actually a year ago that you think government should really just be hands-off when it comes to innovation. Though with this bill, there is a lot of support for EVs. And it could be the biggest change that we've seen throughout the country in terms of the infrastructure of EVs, and it helps Tesla. What do you think the role of government should be?",
+          "reference": "I think the role of government should be that of like a referee, but not a player on the field. Generally, government should, I think, just try to get out of the way and not impede progress. I think that there's a general problem, not just in the US, but in most countries where the rules and regulations keep increasing every year. Rules and regulations are immortal; they don't die. Occasionally you see some law with a sunset provision. But really, otherwise, the vast majority of rules and regulations live forever. And so, if more rules and regulations are applied every year, and it just keeps growing and growing, eventually, it just takes longer and longer, and it's harder to do things. And there's not really an effective garbage collection system for moving rules and regulations. And so, gradually, this hardens the arteries of civilization, where you're able to do less and less over time. So I think the government should be really trying hard to get rid of rules and regulations that perhaps had some merit at some point but don't have merit currently. But there's very little effort in this direction. This is a big problem.",
+          "answer": "Yeah, I think the role of government should be hands-off when it comes to innovation. I think that's actually the best way to solve the world's problems. We need to be hands-off and let people do what they think is best.",
+          "latency_seconds": 6.126211108000007,
+          "tokens": 49,
+          "tokens_per_second": 7.99841845737451,
+          "rougeL": 0.168
+        },
+        {
+          "question": "Well, yeah, the lesson there is to be grateful for the way things are now for some of us. We've spoken about this offline. I'd love to get your thought about it here. If I sat down for a long form in person conversation with the President of Russia, Vladimir Putin, would you potentially want to call in for a few minutes to join in on a conversation with him moderated and translated by me?",
+          "reference": "Sure, yeah. Sure. I'd be happy to do that.",
+          "answer": "Yeah, I would be happy to do that. I would just be sure that I would be prepared for the fact that I would be translating for him.",
+          "latency_seconds": 4.874035086999811,
+          "tokens": 32,
+          "tokens_per_second": 6.5654020598562095,
+          "rougeL": 0.3684210526315789
+        },
+        {
+          "question": "I think you made it clear. I mean, at least to me, it's super exciting everything that's going on outside of what Andrej is doing. Just the whole infrastructure, the software. I mean, everything is going on with data engine, whatever it's called. The whole process is just a work of art to me.",
+          "reference": "The sheer scale of it boggles the mind. The training, the amount of work done with, like, we've written all this custom software for training and labeling, and to do auto labeling. Auto labeling is essential. Because especially when you got like surround video \u2013 to label surround video from scratch is extremely difficult. It takes humans such a long time to even label one video clip, like several hours. Or, to auto label it, we just apply a lot of compute to the video clips to pre-assign and guess what all the things are that are going on in this surround video.",
+          "answer": "It's like a whole new kind of art.",
+          "latency_seconds": 3.10449645899962,
+          "tokens": 10,
+          "tokens_per_second": 3.2211342908802543,
+          "rougeL": 0.07079646017699116
+        },
+        {
+          "question": "And we can recruit them as engineers to program for us. Crime guys.",
+          "reference": "Yeah. I mean, the joke is like, what's the best place to hide a dead body would be the second page of Google search results. Nobody ever goes there.",
+          "answer": "Yeah, but you can't just recruit them to be programmers and then teach them how to program. You have to teach them how to think like programmers.",
+          "latency_seconds": 3.678387391999877,
+          "tokens": 31,
+          "tokens_per_second": 8.427606093752356,
+          "rougeL": 0.10344827586206898
+        },
+        {
+          "question": "Okay, we're going to come to this. So, Model 3, it's supposed to be coming in July-ish.",
+          "reference": "Yeah, it's looking quite good for starting production in July.",
+          "answer": "I think, if you're not already in the car, that's, you know, it's going to be a lot more fun when you're in the car than it is when you're in the garage.",
+          "latency_seconds": 4.528337938999812,
+          "tokens": 43,
+          "tokens_per_second": 9.49575773258158,
+          "rougeL": 0.12244897959183672
+        },
+        {
+          "question": "Give them a chance to make money.",
+          "reference": "Yeah, absolutely. I mean, right now, if you're on Twitter, you'll see a lot of links posted to YouTube and Tik Tok. And that's because, at least until now, Twitter is not even given them enough video length to post a video, and then they give the content creators no means of monetizing the video. So we're going to change that rapidly at Twitter. That's going to be transformative. But if we can get enough verified users, and we're going to prioritize Twitter search replies and mentions by verified users first\u2026",
+          "answer": "Well, you know, I think the most important thing is, you can't be a good entrepreneur if you are not a good economist, and that's what I was trying to do.",
+          "latency_seconds": 3.8146730749999733,
+          "tokens": 38,
+          "tokens_per_second": 9.961535170350153,
+          "rougeL": 0.13846153846153847
+        },
+        {
+          "question": "How far back in history did you go? Did you go World War II?",
+          "reference": "Well, it was supposed to be a deep dive on fighters and bomber technology in World War II. But that ended up being more wide-ranging than that. Because I just went down the whole rabbit hole of studying all of the fighters and bombers in World War II, and the constant rock, paper, scissors game that one country makes this plane, that would make a plane to beat that, and that try to make a plane to beat that. And really, what matters is the pace of innovation and also access to high-quality fuel and raw materials. Germany had some amazing designs, but they couldn't make them because they couldn't get the raw materials. And they had a real problem with oil and fuel, basically. The fuel quality was extremely variable.",
+          "answer": "Well, I mean, I think I was probably in the 1940s, but I don't know what the exact year was, I'm not sure. It was probably the 1940s, but I don't know. I think I was in the military for a few months in the 1940s. I think I was in the military for about 3 years, so maybe 3 years, but I don't know, it's probably not that long.",
+          "latency_seconds": 7.696792868999637,
+          "tokens": 98,
+          "tokens_per_second": 12.732575979108711,
+          "rougeL": 0.12380952380952381
+        },
+        {
+          "question": "So. Okay. Right on time. Hello, everybody. Thank you for joining us. My name is Rob Robin Wheeler. And I have been at Twitter for over a decade on the sales team in various roles. And I am excited to be here and joined by Yoel Roth, who is the head of Trust and Safety , who's also been at Twitter for a very long time, and Elon Musk, our CEO, new CEO, Chief Twits , Chief Complaint Officer , what else are you calling yourself today?",
+          "reference": "Well, I'm like a complaint hotline, so listening to concerns and trying to address them.",
+          "answer": "Well, I'm not sure what to call myself. I just call it a human.",
+          "latency_seconds": 4.398992865999844,
+          "tokens": 18,
+          "tokens_per_second": 4.091845690208636,
+          "rougeL": 0.2580645161290323
+        },
+        {
+          "question": "And so even with a machine designed to escape Earth's gravity, I think you told me last time, this thing could actually take a fully loaded 747, people, cargo, everything, into orbit.",
+          "reference": "Exactly. This can take a fully loaded 747 with maximum fuel, maximum passengers, maximum cargo on the 747 \u2013 this can take it as cargo.",
+          "answer": "Well, you know, I think the thing is, we will have an orbital hotel, and people will be in there, and it would be the hotel that would orbit the Earth. And it would be an orbital hotel, and it would be a very large hotel, probably a hundred stories.",
+          "latency_seconds": 5.687618555999961,
+          "tokens": 59,
+          "tokens_per_second": 10.373410139778088,
+          "rougeL": 0.05405405405405406
+        },
+        {
+          "question": "Yeah. To make the best cars in the world, we designed vehicles in factories from the ground up. And now we do this for batteries as well. Let's get started. We have a plan to halve the cost per kilowatt-hour. And it's not a plan that rests on a single innovation, some research project that will never see the light of day. It's a plan that has taken creative engineering and industrialization across every facet of what makes a cell into a battery pack, from raw material to the finished thing. And we're going to go through that plan with you today, step-by-step, and build up how we get to these goals and how we accelerate this transition and make our vehicles and our grid batteries more affordable.",
+          "reference": "Yeah. I mean, we basically thought through every element of the battery, or almost every element. There are a few more elements that we won't get to today, but we will get to in the future.",
+          "answer": "We're going to be able to make a battery pack for electric cars from a factory floor. We're going to be able to make one for electric buses from a factory floor. We're going to be able to make one for trains from a factory floor. And, ultimately, we're going to be able to make one for a grid battery from a factory floor.",
+          "latency_seconds": 8.69959582499996,
+          "tokens": 74,
+          "tokens_per_second": 8.506142295409493,
+          "rougeL": 0.1333333333333333
+        },
+        {
+          "question": "Right. But that's basically what it is.",
+          "reference": "But I think there is a tremendous amount of potential that will be very difficult to achieve but possible. And I think, ultimately, it could be one of the most valuable companies in the world.",
+          "answer": "It's basically what it is.",
+          "latency_seconds": 1.7679540210001505,
+          "tokens": 7,
+          "tokens_per_second": 3.959378986587007,
+          "rougeL": 0.048780487804878044
+        },
+        {
+          "question": "I mean, this is cool. So you're rolling this out in a couple week's time, I think, with four different roofing types.",
+          "reference": "Yeah, we're starting off with two, two initially, and the second two will be introduced early next year.",
+          "answer": "I think the first one is going to be a roof that can be 1/3 the size of a house. And it's very simple to install. It's basically a roof that can be cut, and then you just stick it on. So, it's very easy to install and is a great option if you want to have a roof that's smaller than a house, and you're trying to save money on a roof. And then we're going to have a second roof that's bigger than a house. And it's 1/4 the size of a house. So, it's still a very simple installation,",
+          "latency_seconds": 10.199174109000069,
+          "tokens": 128,
+          "tokens_per_second": 12.550035780549017,
+          "rougeL": 0.0606060606060606
+        },
+        {
+          "question": "Yeah. The 30s, there's a lot of lessons there to me, in particular, that it feels like humans, like all of us have that zeal, Solschenizyn mind that the line between good and evil runs the heart in every man, that all of us are capable of evil, all of us are capable of good. It's almost like this kind of responsibility that all of us have to tend towards the good. And so, to me, looking at history is almost like an example of, look, you have some charismatic leader that convinces you of things is too easy, based on that story to do evil onto each other, onto your family and to others. So it's our responsibility to do good. It's not like now is somehow different from history; that can happen again. All that can happen again. And yes, most of the time, you're right. I mean, the optimistic view here is mostly people just living life. And as you've often memed about, the quality of life was way worse back in the day and keeps improving over time, through innovation to technology. But still, it's somehow notable that these blimps of atrocities happen.",
+          "reference": "Sure. Yeah, I mean, life was really tough for most of history. I mean, probably for most of human history, a good year would be one where not that many people in your village died of the plague, starvation, freezing to death, or being killed by a neighboring village. It's like, \"Well, it wasn't that bad. You know, it was only like, we lost 5% this year. That was a good year.\" That would be par for the course. Just not starving to death would have been the primary goal of most people throughout history. Just making sure we'll have enough food to last through the winter and not freeze or whatever. Now, food is plentiful. We have an obesity problem.",
+          "answer": "Yes, the quality of life was not very good.",
+          "latency_seconds": 6.417222511000091,
+          "tokens": 11,
+          "tokens_per_second": 1.7141372269925712,
+          "rougeL": 0.06015037593984962
+        },
+        {
+          "question": "And you said also that it will solve some labor issues. What are some things that you envision this bot doing?",
+          "reference": "Well, it has the potential to be a generalized substitute for human labor over time. The economy, the foundation of the economy is labor, and capital equipment is essentially distilled labor. So I was talking to a friend of mine actually, to say, you know, just like what should we optimize for? And what he said was gross profit per employee, fully considered to get into the supply chain and that. The fundamental constraint is labor. There are not enough people. I can't emphasize this enough; there are not enough people. And I think one of the biggest risks to civilization is the low birth rate and the rapidly declining birth rate. And yet so many people, including smart people, think that there are too many people in the world and think that the population is growing out of control. It's completely the opposite. Please look at the numbers. If people don't have more children, civilization is going to crumble. Mark my words.",
+          "answer": "Yeah, so it's going to be a great tool for all sorts of things. It's going to be great for people who are homebound and don't want to be on the phone with family members or friends. It's going to be great for people who can't go to the hospital because they have a sick parent or a sick sibling. It's going to be great for people who don't want to go to the doctor's office. So I think it's going to be great for all sorts of people.",
+          "latency_seconds": 8.471168539000246,
+          "tokens": 105,
+          "tokens_per_second": 12.39498417681015,
+          "rougeL": 0.17424242424242428
+        },
+        {
+          "question": "Right. So, this is allowing you to dream of this really ambitious idea of sending many, many, many people to Mars in, what 10 or 20 years time, I guess. And you've designed this outrageous rocket to do it. Help us understand the scale of this thing. (Showing picture)",
+          "reference": "Well, visually you can see that's a person. And that's the vehicle.",
+          "answer": "Okay, yeah. I mean, I think this is just, I'm not sure what to say. I guess I'll say that you could build a rocket that costs less than $100 million to build and that can carry a payload of 100,000 kilograms. And that's 1/100th the amount of material that would be needed to build a rocket that costs about $100 million and can carry a payload of 10,000 kilograms. So, the amount of material saved is about 10,000 times 100 million.",
+          "latency_seconds": 9.539175524999791,
+          "tokens": 112,
+          "tokens_per_second": 11.741056625541278,
+          "rougeL": 0.13592233009708737
+        },
+        {
+          "question": "In the next half hour or so, we're going to spend some time exploring your vision for what an exciting future might look like, which I guess makes the first question a little ironic: Why are you boring?",
+          "reference": "I ask myself that frequently. We're trying to dig a hole under LA, and this is to create the beginning of what will hopefully be a 3D network of tunnels to alleviate congestion. So right now, one of the most soul-destroying things is traffic. It affects people in every part of the world. It takes away so much of your life. It's horrible. It's particularly horrible in LA.",
+          "answer": "Yeah, it's just that, I mean, I don't know exactly what you're asking, but I would say that, I guess, there's a lot of things that are not exciting or inspiring to people. And it's not like, say, if we can just sort of look at the future and it's not exciting, then we can just sort of do nothing and say, 'This is not exciting.' And that's not what people want to do. They want to be inspired by the future. They want to be excited about the future. And that's what we should be doing. We should be doing this.",
+          "latency_seconds": 10.215506969999751,
+          "tokens": 128,
+          "tokens_per_second": 12.529970404396202,
+          "rougeL": 0.14285714285714285
+        }
+      ]
+    },
+    "Granite": {
+      "summary": {
+        "size_MB": 2099.5,
+        "average_latency": 18.704,
+        "tokens_per_second": 3.192,
+        "average_rougeL": 0.1396
+      },
+      "details": [
+        {
+          "question": "Awesome. Oh, go ahead, David, were you gonna say something? Yeah, I got another one. I'm pretty sure as I'm going to ask all these questions this will be the last time I'm invited on to a Spaces, but here it goes nothing. The checkmark used to stand for something. Now, anyone that pays $8 a month can get the check mark. What's the process by which accounts are verified in this new world?",
+          "reference": "Someone has to have a phone and a credit card and eight dollars a month. So, that's the bar. However, we will actively suspend accounts engaged in deception or trickery of any kind. It is a leveling of the playing field here. It will be less special obviously to have a checkmark. But I think this is a good thing. But if there's impersonation, trickery, deception, we will actively be suspending accounts. So I think it's gonna be a good world. I mean, you know, don't we believe in one person one vote ? I think we do. I actually just don't the lords and peasants situation where some people have blue checkmarks and some don't. And this is, you know, at least in the United States, we fought a war to get rid of that stuff. Anyway, that's just philosophically how I feel. And maybe this is a dumb decision, but we'll see.",
+          "answer": "It's actually a lot more difficult than it used to be, because what we want to do is make sure that the accounts are real accounts and that the people are actually real people. So, the process of verification is actually pretty long and pretty difficult, and it takes a while to get through. It's not instantaneous.",
+          "latency_seconds": 21.82721490499989,
+          "tokens": 65,
+          "tokens_per_second": 2.977933753019065,
+          "rougeL": 0.14545454545454545
+        },
+        {
+          "question": "Yeah, and I think this is what the concern is exactly of a lot of our partners.",
+          "reference": "Not to harp too much on this sort of $8 verified thing, but the propensity of someone to engage in hate speech, if they have paid $8 and are risking the suspension of their account is going to be far, far less. I mean, think of it more like, if you, like, how much hate speech do you encounter if you go to a party? Or just, you know, at an event with people\u2026",
+          "answer": "Yeah, and I think it's important to point out that in the development of this system, we've been transparent about what we're trying to achieve, and we're trying to achieve a system that's safer than a human being. So, we've been very careful in our development to not let safety be compromised, and we've been very careful to not let the autonomy of the vehicle be compromised.",
+          "latency_seconds": 20.374415710999983,
+          "tokens": 81,
+          "tokens_per_second": 3.975574129287484,
+          "rougeL": 0.12162162162162163
+        },
+        {
+          "question": "Got it. This is not an either-or, this in your mind. This is in addition to. High quality journalism has a role in the world and on Twitter clearly.",
+          "reference": "Absolutely. No question. I'm not saying that we should somehow downplay major publications or prominent journalists. I'm simply saying we should elevate the people and give voice to the people. Vox populi, vox Dei .",
+          "answer": "Absolutely. It's a very important thing.",
+          "latency_seconds": 7.046374245000152,
+          "tokens": 9,
+          "tokens_per_second": 1.2772526248355414,
+          "rougeL": 0.046511627906976744
+        },
+        {
+          "question": "Yeah. So you were on the podcast with Dan; I just had a chat with him about it. He said, you guys went military and all that kind of stuff?",
+          "reference": "Yeah. It was basically\u2026 I think it should be titled \u2018engineer wars'. Essentially, when there's a rapid change in the rate of technology, then engineering plays a pivotal role in victory in battle.",
+          "answer": "Yeah. We went to the Air Force Academy. I didn't go because I didn't want to go. It was a lot of trouble. And I didn't really want to go. But my parents pushed me to go, and I did. I went to the Air Force Academy, but then I was kicked out for a while.",
+          "latency_seconds": 18.694903559000068,
+          "tokens": 68,
+          "tokens_per_second": 3.63735494999457,
+          "rougeL": 0.15053763440860216
+        },
+        {
+          "question": "Well, I want to come back to autonomous vehicles, but wanted to just stay a little bit more on the role of government. You said at this conference actually a year ago that you think government should really just be hands-off when it comes to innovation. Though with this bill, there is a lot of support for EVs. And it could be the biggest change that we've seen throughout the country in terms of the infrastructure of EVs, and it helps Tesla. What do you think the role of government should be?",
+          "reference": "I think the role of government should be that of like a referee, but not a player on the field. Generally, government should, I think, just try to get out of the way and not impede progress. I think that there's a general problem, not just in the US, but in most countries where the rules and regulations keep increasing every year. Rules and regulations are immortal; they don't die. Occasionally you see some law with a sunset provision. But really, otherwise, the vast majority of rules and regulations live forever. And so, if more rules and regulations are applied every year, and it just keeps growing and growing, eventually, it just takes longer and longer, and it's harder to do things. And there's not really an effective garbage collection system for moving rules and regulations. And so, gradually, this hardens the arteries of civilization, where you're able to do less and less over time. So I think the government should be really trying hard to get rid of rules and regulations that perhaps had some merit at some point but don't have merit currently. But there's very little effort in this direction. This is a big problem.",
+          "answer": "Well, I think government should be hands-off on innovation, because innovation can be done by anyone. It's just a matter of having enough resources. I think government can be hands-off on innovation and provide incentives for innovation. So, I think government should be hands-off on innovation. I mean, there's no way for government to be hands-off on innovation. It's not possible, but the role of government should be to provide incentives for innovation and to help people who are innovating.",
+          "latency_seconds": 28.633920067999952,
+          "tokens": 99,
+          "tokens_per_second": 3.457437883632223,
+          "rougeL": 0.15753424657534248
+        },
+        {
+          "question": "Well, yeah, the lesson there is to be grateful for the way things are now for some of us. We've spoken about this offline. I'd love to get your thought about it here. If I sat down for a long form in person conversation with the President of Russia, Vladimir Putin, would you potentially want to call in for a few minutes to join in on a conversation with him moderated and translated by me?",
+          "reference": "Sure, yeah. Sure. I'd be happy to do that.",
+          "answer": "Well, I think it would be good to have a conversation. I would love to have a conversation with Vladimir Putin. I think it could be good. I think, in general, I think the world would be better off if there were more conversations between the leaders of Russia and the leaders of the United States. We could have a conversation with him. I think it would be good for the world if we had a conversation with him.",
+          "latency_seconds": 25.455874476999725,
+          "tokens": 88,
+          "tokens_per_second": 3.4569623636190965,
+          "rougeL": 0.06741573033707866
+        },
+        {
+          "question": "I think you made it clear. I mean, at least to me, it's super exciting everything that's going on outside of what Andrej is doing. Just the whole infrastructure, the software. I mean, everything is going on with data engine, whatever it's called. The whole process is just a work of art to me.",
+          "reference": "The sheer scale of it boggles the mind. The training, the amount of work done with, like, we've written all this custom software for training and labeling, and to do auto labeling. Auto labeling is essential. Because especially when you got like surround video \u2013 to label surround video from scratch is extremely difficult. It takes humans such a long time to even label one video clip, like several hours. Or, to auto label it, we just apply a lot of compute to the video clips to pre-assign and guess what all the things are that are going on in this surround video.",
+          "answer": "Well, thank you. I mean, I'm very grateful. I was really, really excited about the data pipeline. I think it was a mistake not to have done that earlier. I mean, it was a mistake not to have done that earlier, but I was excited about the data pipeline because it was like\u2026 it was like a big puzzle. It was like a big puzzle with lots of little pieces. And you're like, 'Okay, now what do I do with this piece?' It was like a big puzzle with lots of little pieces. And you're like, 'Okay, now what do I do with this piece",
+          "latency_seconds": 32.22613707699975,
+          "tokens": 128,
+          "tokens_per_second": 3.971931221361167,
+          "rougeL": 0.1509433962264151
+        },
+        {
+          "question": "And we can recruit them as engineers to program for us. Crime guys.",
+          "reference": "Yeah. I mean, the joke is like, what's the best place to hide a dead body would be the second page of Google search results. Nobody ever goes there.",
+          "answer": "Yes, I mean, I think we should just have a war on crime. It's like a war on cancer. It's like a war on drugs. It's like a war on poverty.",
+          "latency_seconds": 12.410024567000164,
+          "tokens": 40,
+          "tokens_per_second": 3.2232007103648366,
+          "rougeL": 0.15625
+        },
+        {
+          "question": "Okay, we're going to come to this. So, Model 3, it's supposed to be coming in July-ish.",
+          "reference": "Yeah, it's looking quite good for starting production in July.",
+          "answer": "It's going to be in July. It's going to be in the second half of July.",
+          "latency_seconds": 9.224477280999963,
+          "tokens": 20,
+          "tokens_per_second": 2.168144534454524,
+          "rougeL": 0.27586206896551724
+        },
+        {
+          "question": "Give them a chance to make money.",
+          "reference": "Yeah, absolutely. I mean, right now, if you're on Twitter, you'll see a lot of links posted to YouTube and Tik Tok. And that's because, at least until now, Twitter is not even given them enough video length to post a video, and then they give the content creators no means of monetizing the video. So we're going to change that rapidly at Twitter. That's going to be transformative. But if we can get enough verified users, and we're going to prioritize Twitter search replies and mentions by verified users first\u2026",
+          "answer": "Well, you know, I think the thing is, we'll have more people in the future, and we don't want to be so short-sighted that we are like, \"Well, you know, we can't afford to have more people, so we can't have more people.\" And that's just kind of a dumb thing to say.",
+          "latency_seconds": 17.64327812600004,
+          "tokens": 71,
+          "tokens_per_second": 4.024195475067116,
+          "rougeL": 0.14102564102564102
+        },
+        {
+          "question": "How far back in history did you go? Did you go World War II?",
+          "reference": "Well, it was supposed to be a deep dive on fighters and bomber technology in World War II. But that ended up being more wide-ranging than that. Because I just went down the whole rabbit hole of studying all of the fighters and bombers in World War II, and the constant rock, paper, scissors game that one country makes this plane, that would make a plane to beat that, and that try to make a plane to beat that. And really, what matters is the pace of innovation and also access to high-quality fuel and raw materials. Germany had some amazing designs, but they couldn't make them because they couldn't get the raw materials. And they had a real problem with oil and fuel, basically. The fuel quality was extremely variable.",
+          "answer": "No, I didn't go World War II. I didn't go too far back in history. I mean, I've been reading books about World War II, I guess, for the last year or two. But I haven't read that many. I mean, I've read a ton of books. I just don't remember them.",
+          "latency_seconds": 18.448367660000258,
+          "tokens": 69,
+          "tokens_per_second": 3.740168304950132,
+          "rougeL": 0.14507772020725387
+        },
+        {
+          "question": "So. Okay. Right on time. Hello, everybody. Thank you for joining us. My name is Rob Robin Wheeler. And I have been at Twitter for over a decade on the sales team in various roles. And I am excited to be here and joined by Yoel Roth, who is the head of Trust and Safety , who's also been at Twitter for a very long time, and Elon Musk, our CEO, new CEO, Chief Twits , Chief Complaint Officer , what else are you calling yourself today?",
+          "reference": "Well, I'm like a complaint hotline, so listening to concerns and trying to address them.",
+          "answer": "Chief Twits. I mean, I'm just the chief thing. The chief of everything.",
+          "latency_seconds": 13.139467332000095,
+          "tokens": 19,
+          "tokens_per_second": 1.4460251332812448,
+          "rougeL": 0.13333333333333333
+        },
+        {
+          "question": "And so even with a machine designed to escape Earth's gravity, I think you told me last time, this thing could actually take a fully loaded 747, people, cargo, everything, into orbit.",
+          "reference": "Exactly. This can take a fully loaded 747 with maximum fuel, maximum passengers, maximum cargo on the 747 \u2013 this can take it as cargo.",
+          "answer": "Yes, that's right. So, the first stage of Starship would be able to take a fully loaded 747 into orbit. But, as you said, I think the first stage is reusable, and the second stage is also reusable. So, it's much cheaper than the shuttle or anything else. And because the second stage is also reusable, it's even cheaper than that.",
+          "latency_seconds": 21.160310219000166,
+          "tokens": 78,
+          "tokens_per_second": 3.6861463368321794,
+          "rougeL": 0.15909090909090912
+        },
+        {
+          "question": "Yeah. To make the best cars in the world, we designed vehicles in factories from the ground up. And now we do this for batteries as well. Let's get started. We have a plan to halve the cost per kilowatt-hour. And it's not a plan that rests on a single innovation, some research project that will never see the light of day. It's a plan that has taken creative engineering and industrialization across every facet of what makes a cell into a battery pack, from raw material to the finished thing. And we're going to go through that plan with you today, step-by-step, and build up how we get to these goals and how we accelerate this transition and make our vehicles and our grid batteries more affordable.",
+          "reference": "Yeah. I mean, we basically thought through every element of the battery, or almost every element. There are a few more elements that we won't get to today, but we will get to in the future.",
+          "answer": "Sure. And we'll also be talking about some of the obstacles that have been encountered and how we're going to overcome them. So that's part of the plan is to share the obstacles and how we're going to overcome them.",
+          "latency_seconds": 21.176332291999643,
+          "tokens": 47,
+          "tokens_per_second": 2.219458938966332,
+          "rougeL": 0.19753086419753088
+        },
+        {
+          "question": "Right. But that's basically what it is.",
+          "reference": "But I think there is a tremendous amount of potential that will be very difficult to achieve but possible. And I think, ultimately, it could be one of the most valuable companies in the world.",
+          "answer": "It's just like a big giant, like, you know, like when you see a big ship in the distance, and it's huge, but it's far away, and you can't see the detail.",
+          "latency_seconds": 12.737544847999743,
+          "tokens": 43,
+          "tokens_per_second": 3.3758467988242304,
+          "rougeL": 0.11267605633802817
+        },
+        {
+          "question": "I mean, this is cool. So you're rolling this out in a couple week's time, I think, with four different roofing types.",
+          "reference": "Yeah, we're starting off with two, two initially, and the second two will be introduced early next year.",
+          "answer": "Yeah, exactly. So we're going to be rolling out this new solar roof system in the next couple of weeks. It's going to be a limited production run initially, but we're going to expand production as we go along.",
+          "latency_seconds": 14.223857731000408,
+          "tokens": 47,
+          "tokens_per_second": 3.3043075155036963,
+          "rougeL": 0.1639344262295082
+        },
+        {
+          "question": "Yeah. The 30s, there's a lot of lessons there to me, in particular, that it feels like humans, like all of us have that zeal, Solschenizyn mind that the line between good and evil runs the heart in every man, that all of us are capable of evil, all of us are capable of good. It's almost like this kind of responsibility that all of us have to tend towards the good. And so, to me, looking at history is almost like an example of, look, you have some charismatic leader that convinces you of things is too easy, based on that story to do evil onto each other, onto your family and to others. So it's our responsibility to do good. It's not like now is somehow different from history; that can happen again. All that can happen again. And yes, most of the time, you're right. I mean, the optimistic view here is mostly people just living life. And as you've often memed about, the quality of life was way worse back in the day and keeps improving over time, through innovation to technology. But still, it's somehow notable that these blimps of atrocities happen.",
+          "reference": "Sure. Yeah, I mean, life was really tough for most of history. I mean, probably for most of human history, a good year would be one where not that many people in your village died of the plague, starvation, freezing to death, or being killed by a neighboring village. It's like, \"Well, it wasn't that bad. You know, it was only like, we lost 5% this year. That was a good year.\" That would be par for the course. Just not starving to death would have been the primary goal of most people throughout history. Just making sure we'll have enough food to last through the winter and not freeze or whatever. Now, food is plentiful. We have an obesity problem.",
+          "answer": "Yeah, absolutely. I mean, I think there's a tendency to focus on the bad things, but I do think that there's more good things in the world.",
+          "latency_seconds": 24.833437184000104,
+          "tokens": 34,
+          "tokens_per_second": 1.369121791239829,
+          "rougeL": 0.13071895424836602
+        },
+        {
+          "question": "And you said also that it will solve some labor issues. What are some things that you envision this bot doing?",
+          "reference": "Well, it has the potential to be a generalized substitute for human labor over time. The economy, the foundation of the economy is labor, and capital equipment is essentially distilled labor. So I was talking to a friend of mine actually, to say, you know, just like what should we optimize for? And what he said was gross profit per employee, fully considered to get into the supply chain and that. The fundamental constraint is labor. There are not enough people. I can't emphasize this enough; there are not enough people. And I think one of the biggest risks to civilization is the low birth rate and the rapidly declining birth rate. And yet so many people, including smart people, think that there are too many people in the world and think that the population is growing out of control. It's completely the opposite. Please look at the numbers. If people don't have more children, civilization is going to crumble. Mark my words.",
+          "answer": "I mean, the obvious thing is that it can do the very dangerous part of the job, which is lifting things. So, if the bot could do the lifting and the assembly, then the humans could just do the inspection.",
+          "latency_seconds": 13.679124328000398,
+          "tokens": 46,
+          "tokens_per_second": 3.362788355234157,
+          "rougeL": 0.1262135922330097
+        },
+        {
+          "question": "Right. So, this is allowing you to dream of this really ambitious idea of sending many, many, many people to Mars in, what 10 or 20 years time, I guess. And you've designed this outrageous rocket to do it. Help us understand the scale of this thing. (Showing picture)",
+          "reference": "Well, visually you can see that's a person. And that's the vehicle.",
+          "answer": "Well, it's actually not that outrageous. It's not crazy. We've done a lot of design work and engineering work to make the rocket actually feasible. It's not like we're just like, 'Hey, let's make a rocket that can go to Mars.' We've actually tried to make it as low cost as possible. So, we've tried to make it as high efficiency as possible. And we've tried to make it as cheap as possible. And we've tried to make it as reliable as possible. And we've tried to make it as safe as possible.",
+          "latency_seconds": 30.414486720999776,
+          "tokens": 118,
+          "tokens_per_second": 3.879730112904603,
+          "rougeL": 0.10169491525423728
+        },
+        {
+          "question": "In the next half hour or so, we're going to spend some time exploring your vision for what an exciting future might look like, which I guess makes the first question a little ironic: Why are you boring?",
+          "reference": "I ask myself that frequently. We're trying to dig a hole under LA, and this is to create the beginning of what will hopefully be a 3D network of tunnels to alleviate congestion. So right now, one of the most soul-destroying things is traffic. It affects people in every part of the world. It takes away so much of your life. It's horrible. It's particularly horrible in LA.",
+          "answer": "I mean, I'm not boring. I'm just trying to be brief. I'm not trying to be boring.",
+          "latency_seconds": 10.735001738999927,
+          "tokens": 24,
+          "tokens_per_second": 2.235677327634587,
+          "rougeL": 0.10869565217391305
+        }
+      ]
+    }
+  }
+}
