@@ -105,3 +105,13 @@ All runs were executed on Kaggle (GPU). The Hugging Face token is read from the 
 - Part 1 (dataset): `data/elon_qa.json`
 - Part 2 (modelling): done. Two models trained, evaluated, exported to GGUF, and published.
 - Still to do: API (`app/`), web UI (`ui/`), `requirements.txt`, `.devcontainer/`, `report.pdf`.
+
+
+## Part 4 - Published Quantized Models
+
+| Model | Format | Size | Hugging Face |
+|---|---|---|---|
+| LFM2.5 1.2B | GGUF Q4_K_M | 731 MB | [Download Model](https://huggingface.co/Yarahossam3077/elon-lfm2.5-1.2b) |
+| Granite 4.1 3B | GGUF Q4_K_M | 2.10 GB | [Download Model](https://huggingface.co/Yarahossam3077/elon-granite-4.1-3b) |
+
+Republished and validated by Yarahossam3077 using GitHub Codespaces, based on the original team-trained models.
