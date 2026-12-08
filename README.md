@@ -28,6 +28,17 @@ The system prompt used in training and evaluation is the one in `app/config.py` 
   - Test: 131 pairs (the dataset's `test` split), used for the final evaluation
 - The notebook now drops questions of 8 words or fewer from train and validation only (reply fragments such as "And then?"). The test set is unchanged. That change has not been re-run yet, so the numbers below are from the earlier split.
 
+### Dataset v2 (`data/elon_qa_v2.json`)
+
+Built by `python scripts/build_qa_v2.py` from `data/raw_interviews.json`. The site has no more English transcripts than the 57 already scraped, so v2 gets more out of the same transcripts:
+
+- Answers up to 400 words are kept (v1 dropped everything over 200 words, which removed Elon's longest and most substantive replies).
+- Short follow-up questions ("You want to beat Gary.") carry the previous exchange in a `context` field instead of being trained without it.
+- Answers under 12 words are dropped (v1: 8); duplicates from the split-part posts are matched on the answer too.
+- The test split is the v1 test split, unchanged (131 pairs), so results stay comparable.
+
+Result: 1,118 training-pool pairs with 85k answer words (v1: 1,147 pairs, 62k words); 707 pairs have context. `notebooks/notebook.ipynb` now trains on v2 with 5 epochs (best checkpoint kept), learning rate 1e-4, LoRA dropout 0.05, NEFTune noise and a 1,536-token length, and its sampled answers use repetition penalty 1.15 with no repeated 4-grams. v2 has not been trained on yet.
+
 ## Training
 
 - Unsloth LoRA, rank 16, alpha 16, learning rate 2e-4, 3 epochs (186 steps), effective batch size 16, seed 42.
@@ -89,6 +100,50 @@ Not on its own. Every row, including the untrained base models, scores 0.83 to 0
 
 Quality differences between F16 and Q4_K_M were measured on only 10 questions and move in both directions, so they are not a reliable quality result.
 
+## Answer settings for the API (stops the loops)
+
+Greedy decoding makes the fine-tuned models repeat themselves. Use sampling with a repetition penalty:
+
+| Setting | llama.cpp / llama-cpp-python | transformers |
+|---|---|---|
+| Temperature | `temperature=0.7` | `temperature=0.7, do_sample=True` |
+| Top-p | `top_p=0.9` | `top_p=0.9, top_k=0` |
+| Repetition penalty | `repeat_penalty=1.15` | `repetition_penalty=1.15` |
+| No repeated 4-grams | not available | `no_repeat_ngram_size=4` |
+| Answer length (optional) | `max_tokens=130` | `max_new_tokens=130` |
+
+Loop rate on 134 questions (test set + fixed questions), 2 seeds; the real Elon transcripts score 6% on the same check:
+
+| Model | Greedy (old setting) | Penalty 1.15 only (llama.cpp) | Penalty 1.15 + no repeated 4-grams |
+|---|---|---|---|
+| v1 LFM (published) | 59% | 0–1.5% | 0–0.7% |
+| v2 LFM (local, dataset v2) | 77% | 2.2–3.7% | 0.7–2.2% |
+
+## Local LFM experiments (`local/`)
+
+LFM2.5 1.2B trained locally on one 8 GB laptop GPU (RTX 5070) with transformers + PEFT, about 8 minutes per run. Outputs go to `~/elon-runs/` (not in the repo).
+
+```bash
+cd local
+PYTHON=path/to/python bash run_exp.sh v2-baseline                    # train with the notebook's v2 settings
+PYTHON=path/to/python bash run_exp.sh base --generate-only base --negatives 400   # base answers (needed for the style score)
+python evaluate.py base v1 v2-baseline                                # comparison table
+python loop_check.py v2-baseline                                      # loop rate on all test questions
+```
+
+Results on 50 test questions. Style is a classifier's probability that an answer is a real Elon answer (trained on Elon's training answers against the base model's answers). Meaning is the embedding similarity to Elon's real answer.
+
+| Model | Style | Meaning | Avg words | Note |
+|---|---|---|---|---|
+| Real Elon answers | 0.93 | 1.00 | 79 | ceiling |
+| Base LFM (no fine-tuning) | 0.08 | 0.34 | 73 | chatbot voice |
+| v1 (published) | 0.85 | 0.26 | 123 | |
+| **v2** (dataset v2, 5 epochs, best checkpoint at epoch 2) | **0.89** | 0.28 | 123 | best voice |
+| v2 + retrieval of Elon's past answers (trained) | 0.88 | 0.28 | 102 | closer to his real views on common topics |
+| Other variants (temperature, length, LoRA rank 32, no short answers) | 0.87–0.90 | 0.24–0.27 | 97–141 | no gain beyond noise |
+
+Conclusion: the 1.2B model copies Elon's voice well and no longer loops with the settings above, but it invents facts. Meaning scores differ by about 0.03 between runs from sampling alone, so the variants are not meaningfully different. A larger model (Qwen3-8B, `RUN = "qwen8b"` in the notebook) is the next step for content.
+
 ## Notebooks
 
 Stored in `notebooks/`:
@@ -96,7 +151,7 @@ Stored in `notebooks/`:
 - `talk-like-elon-lfm.ipynb`: full run for LFM2.5 1.2B (with outputs).
 - `talk-like-elon-granite.ipynb`: full run for Granite 4.1 3B (with outputs).
 - `talk-like-elon-sampled-eval.ipynb`: sampled re-evaluation with BERTScore (with outputs). Writes `eval_sampled_results.json`.
-- `notebook.ipynb`: the single template notebook, with the config switch `RUN = "lfm"` or `"granite"`.
+- `notebook.ipynb`: the single template notebook, with the config switch `RUN = "lfm"`, `"granite"` or `"qwen8b"` (Qwen3-8B split across both Kaggle T4s). Trains on dataset v2 and writes an `examples_<RUN>.txt` file with 20 test answers.
 
 All runs were executed on Kaggle (GPU). The Hugging Face token is read from the Kaggle secret `HF_TOKEN`.
 
