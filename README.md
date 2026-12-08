@@ -10,8 +10,10 @@ All models are public. Collection: [Talk Like Elon](https://huggingface.co/colle
 
 | Model | Base model | Merged model + GGUF (Q4_K_M) | LoRA adapter only |
 |---|---|---|---|
-| LFM2.5 1.2B | `unsloth/LFM2.5-1.2B-Instruct` | [bassatbassat/elon-lfm2.5-1.2b](https://huggingface.co/bassatbassat/elon-lfm2.5-1.2b), file `elon-lfm2.5-1.2b.Q4_K_M.gguf` | [bassatbassat/elon-lfm2.5-1.2b-lora](https://huggingface.co/bassatbassat/elon-lfm2.5-1.2b-lora) |
+| LFM2.5 1.2B (**v2**) | `unsloth/LFM2.5-1.2B-Instruct` | [bassatbassat/elon-lfm2.5-1.2b](https://huggingface.co/bassatbassat/elon-lfm2.5-1.2b), file `elon-lfm2.5-1.2b.Q4_K_M.gguf` | [bassatbassat/elon-lfm2.5-1.2b-lora](https://huggingface.co/bassatbassat/elon-lfm2.5-1.2b-lora) |
 | Granite 4.1 3B | `unsloth/granite-4.1-3b` | [bassatbassat/elon-granite-4.1-3b](https://huggingface.co/bassatbassat/elon-granite-4.1-3b), file `elon-granite-4.1-3b.Q4_K_M.gguf` | [bassatbassat/elon-granite-4.1-3b-lora](https://huggingface.co/bassatbassat/elon-granite-4.1-3b-lora) |
+
+The LFM2.5 repos hold **v2** (the `v2-baseline` run below, trained on dataset v2). It replaced v1 in the same repos, so existing links and the API pick it up; v1 is still in each repo's commit history. Use the anti-loop answer settings below with it.
 
 The GGUF files run on CPU with llama.cpp or llama-cpp-python. The LoRA repos need the matching base model to load.
 
