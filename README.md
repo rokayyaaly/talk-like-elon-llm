@@ -172,3 +172,43 @@ All runs were executed on Kaggle (GPU). The Hugging Face token is read from the 
 | Granite 4.1 3B | GGUF Q4_K_M | 2.10 GB | [Download Model](https://huggingface.co/Yarahossam3077/elon-granite-4.1-3b) |
 
 Republished and validated by Yarahossam3077 using GitHub Codespaces, based on the original team-trained models.
+
+
+## Updated Part 4 Benchmark - V2
+
+LFM2.5 was updated to V2. Granite remains unchanged.
+Both published GGUF models were verified using SHA-256
+and benchmarked on GitHub Codespaces.
+
+| Metric | LFM2.5 V2 | Granite |
+|---|---:|---:|
+| Size (MB) | 730.89 | 2099.50 |
+| Average latency (s) | 8.182 | 19.929 |
+| Tokens/sec | 11.226 | 3.375 |
+| ROUGE-L | 0.1177 | 0.1417 |
+
+### Benchmark Settings
+
+- 20 held-out questions per model
+- CPU threads: 2
+- Temperature: 0.7
+- Top-p: 0.9
+- Top-k: 0
+- Repetition penalty: 1.15
+- Maximum tokens: 256
+- Seed: 42
+
+### Updated Hugging Face Models
+
+- https://huggingface.co/Yarahossam3077/elon-lfm2.5-1.2b
+- https://huggingface.co/Yarahossam3077/elon-granite-4.1-3b
+
+LFM2.5 V2 is recommended for CPU deployment,
+with 3.33x higher token throughput than Granite.
+
+Updated benchmark: quantization/benchmark_v2.py
+Updated results: quantization/results_v2.json
+
+Previous benchmark results are retained for reference.
+Decoding settings differ between the two experiments,
+so changes cannot be attributed solely to model weights.
