@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "ui/index.html"
+        ],
+        "createdAt": "2026-12-08T10:29:03.795Z",
+        "reason": "Claude decided: .working-dots shows only while a /chat request is actually in progress, next to a live seconds timer (genuinely live state)"
+      }
+    ]
+  }
+}

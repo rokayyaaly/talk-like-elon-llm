@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T10:37:36.999630+00:00",
+  "title": "Design System: Talk Like Elon",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Espresso Ground",
+        "tonalRamp": [
+          "oklch(15% 0.007 55)",
+          "oklch(25% 0.009 55)",
+          "oklch(35% 0.01 55)",
+          "oklch(45% 0.012 55)",
+          "oklch(58% 0.013 55)",
+          "oklch(70% 0.011 55)",
+          "oklch(82% 0.009 55)",
+          "oklch(95% 0.007 55)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Rail Panel",
+        "tonalRamp": [
+          "oklch(15% 0.007 60)",
+          "oklch(25% 0.009 60)",
+          "oklch(35% 0.012 60)",
+          "oklch(45% 0.014 60)",
+          "oklch(58% 0.015 60)",
+          "oklch(70% 0.013 60)",
+          "oklch(82% 0.01 60)",
+          "oklch(95% 0.007 60)"
+        ]
+      },
+      "foam": {
+        "role": "neutral",
+        "displayName": "Foam Shadow",
+        "tonalRamp": [
+          "oklch(15% 0.008 55)",
+          "oklch(25% 0.011 55)",
+          "oklch(35% 0.014 55)",
+          "oklch(45% 0.016 55)",
+          "oklch(58% 0.018 55)",
+          "oklch(70% 0.015 55)",
+          "oklch(82% 0.012 55)",
+          "oklch(95% 0.008 55)"
+        ]
+      },
+      "cue-stock": {
+        "role": "neutral",
+        "displayName": "Cue Stock",
+        "tonalRamp": [
+          "oklch(15% 0.008 55)",
+          "oklch(25% 0.011 55)",
+          "oklch(35% 0.014 55)",
+          "oklch(45% 0.017 55)",
+          "oklch(58% 0.019 55)",
+          "oklch(70% 0.016 55)",
+          "oklch(82% 0.012 55)",
+          "oklch(95% 0.008 55)"
+        ]
+      },
+      "desk-well": {
+        "role": "neutral",
+        "displayName": "Desk Well",
+        "tonalRamp": [
+          "oklch(15% 0.008 60)",
+          "oklch(25% 0.01 60)",
+          "oklch(35% 0.012 60)",
+          "oklch(45% 0.015 60)",
+          "oklch(58% 0.016 60)",
+          "oklch(70% 0.013 60)",
+          "oklch(82% 0.011 60)",
+          "oklch(95% 0.008 60)"
+        ]
+      },
+      "walnut": {
+        "role": "neutral",
+        "displayName": "Walnut",
+        "tonalRamp": [
+          "oklch(15% 0.012 50)",
+          "oklch(25% 0.018 50)",
+          "oklch(35% 0.023 50)",
+          "oklch(45% 0.029 50)",
+          "oklch(58% 0.032 50)",
+          "oklch(70% 0.026 50)",
+          "oklch(82% 0.019 50)",
+          "oklch(95% 0.012 50)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule Line",
+        "tonalRamp": [
+          "oklch(15% 0.009 50)",
+          "oklch(25% 0.013 50)",
+          "oklch(35% 0.017 50)",
+          "oklch(45% 0.02 50)",
+          "oklch(58% 0.023 50)",
+          "oklch(70% 0.019 50)",
+          "oklch(82% 0.014 50)",
+          "oklch(95% 0.009 50)"
+        ]
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Soft Rule",
+        "tonalRamp": [
+          "oklch(15% 0.008 50)",
+          "oklch(25% 0.011 50)",
+          "oklch(35% 0.014 50)",
+          "oklch(45% 0.016 50)",
+          "oklch(58% 0.018 50)",
+          "oklch(70% 0.015 50)",
+          "oklch(82% 0.012 50)",
+          "oklch(95% 0.008 50)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Overlay Frame",
+        "tonalRamp": [
+          "oklch(15% 0.011 50)",
+          "oklch(25% 0.015 50)",
+          "oklch(35% 0.02 50)",
+          "oklch(45% 0.024 50)",
+          "oklch(58% 0.028 50)",
+          "oklch(70% 0.022 50)",
+          "oklch(82% 0.017 50)",
+          "oklch(95% 0.011 50)"
+        ]
+      },
+      "desk-line": {
+        "role": "neutral",
+        "displayName": "Desk Frame",
+        "tonalRamp": [
+          "oklch(15% 0.014 55)",
+          "oklch(25% 0.02 55)",
+          "oklch(35% 0.026 55)",
+          "oklch(45% 0.033 55)",
+          "oklch(58% 0.037 55)",
+          "oklch(70% 0.029 55)",
+          "oklch(82% 0.022 55)",
+          "oklch(95% 0.014 55)"
+        ]
+      },
+      "tungsten-amber": {
+        "role": "primary",
+        "displayName": "Tungsten Amber",
+        "tonalRamp": [
+          "oklch(15% 0.039 70)",
+          "oklch(25% 0.063 70)",
+          "oklch(35% 0.087 70)",
+          "oklch(45% 0.11 70)",
+          "oklch(58% 0.127 70)",
+          "oklch(70% 0.099 70)",
+          "oklch(82% 0.07 70)",
+          "oklch(95% 0.039 70)"
+        ]
+      },
+      "tungsten-amber-hover": {
+        "role": "primary",
+        "displayName": "Tungsten Amber, Lit",
+        "tonalRamp": [
+          "oklch(15% 0.037 72)",
+          "oklch(25% 0.059 72)",
+          "oklch(35% 0.08 72)",
+          "oklch(45% 0.102 72)",
+          "oklch(58% 0.117 72)",
+          "oklch(70% 0.091 72)",
+          "oklch(82% 0.065 72)",
+          "oklch(95% 0.037 72)"
+        ]
+      },
+      "amber-soft": {
+        "role": "primary",
+        "displayName": "Dimmed Amber",
+        "tonalRamp": [
+          "oklch(15% 0.034 68)",
+          "oklch(25% 0.054 68)",
+          "oklch(35% 0.074 68)",
+          "oklch(45% 0.094 68)",
+          "oklch(58% 0.108 68)",
+          "oklch(70% 0.084 68)",
+          "oklch(82% 0.06 68)",
+          "oklch(95% 0.034 68)"
+        ]
+      },
+      "amber-ink": {
+        "role": "primary",
+        "displayName": "Amber Ink",
+        "tonalRamp": [
+          "oklch(15% 0.009 65)",
+          "oklch(25% 0.013 65)",
+          "oklch(35% 0.017 65)",
+          "oklch(45% 0.02 65)",
+          "oklch(58% 0.023 65)",
+          "oklch(70% 0.019 65)",
+          "oklch(82% 0.014 65)",
+          "oklch(95% 0.009 65)"
+        ]
+      },
+      "on-air-red": {
+        "role": "secondary",
+        "displayName": "ON AIR Red",
+        "tonalRamp": [
+          "oklch(15% 0.053 30)",
+          "oklch(25% 0.086 30)",
+          "oklch(35% 0.119 30)",
+          "oklch(45% 0.151 30)",
+          "oklch(58% 0.174 30)",
+          "oklch(70% 0.135 30)",
+          "oklch(82% 0.096 30)",
+          "oklch(95% 0.053 30)"
+        ]
+      },
+      "tally-glow": {
+        "role": "secondary",
+        "displayName": "Tally Glow",
+        "tonalRamp": [
+          "oklch(15% 0.059 32)",
+          "oklch(25% 0.095 32)",
+          "oklch(35% 0.131 32)",
+          "oklch(45% 0.168 32)",
+          "oklch(58% 0.193 32)",
+          "oklch(70% 0.149 32)",
+          "oklch(82% 0.106 32)",
+          "oklch(95% 0.059 32)"
+        ]
+      },
+      "signal-green": {
+        "role": "secondary",
+        "displayName": "Signal Green",
+        "tonalRamp": [
+          "oklch(15% 0.037 135)",
+          "oklch(25% 0.059 135)",
+          "oklch(35% 0.08 135)",
+          "oklch(45% 0.102 135)",
+          "oklch(58% 0.117 135)",
+          "oklch(70% 0.091 135)",
+          "oklch(82% 0.065 135)",
+          "oklch(95% 0.037 135)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper Cream",
+        "tonalRamp": [
+          "oklch(15% 0.011 75)",
+          "oklch(25% 0.015 75)",
+          "oklch(35% 0.02 75)",
+          "oklch(45% 0.024 75)",
+          "oklch(58% 0.028 75)",
+          "oklch(70% 0.022 75)",
+          "oklch(82% 0.017 75)",
+          "oklch(95% 0.011 75)"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Paper, Second",
+        "tonalRamp": [
+          "oklch(15% 0.012 72)",
+          "oklch(25% 0.018 72)",
+          "oklch(35% 0.023 72)",
+          "oklch(45% 0.029 72)",
+          "oklch(58% 0.032 72)",
+          "oklch(70% 0.026 72)",
+          "oklch(82% 0.019 72)",
+          "oklch(95% 0.012 72)"
+        ]
+      },
+      "paper-3": {
+        "role": "neutral",
+        "displayName": "Paper, Third",
+        "tonalRamp": [
+          "oklch(15% 0.014 70)",
+          "oklch(25% 0.02 70)",
+          "oklch(35% 0.026 70)",
+          "oklch(45% 0.033 70)",
+          "oklch(58% 0.037 70)",
+          "oklch(70% 0.029 70)",
+          "oklch(82% 0.022 70)",
+          "oklch(95% 0.014 70)"
+        ]
+      },
+      "paper-4": {
+        "role": "neutral",
+        "displayName": "Paper, Hint",
+        "tonalRamp": [
+          "oklch(15% 0.013 72)",
+          "oklch(25% 0.019 72)",
+          "oklch(35% 0.024 72)",
+          "oklch(45% 0.03 72)",
+          "oklch(58% 0.034 72)",
+          "oklch(70% 0.027 72)",
+          "oklch(82% 0.02 72)",
+          "oklch(95% 0.013 72)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Show Title",
+        "purpose": "The slate title only."
+      },
+      "headline": {
+        "displayName": "Cue Title",
+        "purpose": "Empty-state heading in the rail."
+      },
+      "body": {
+        "displayName": "Reading",
+        "purpose": "Base text, questions (italic), inputs, slate copy."
+      },
+      "answer": {
+        "displayName": "Answer",
+        "purpose": "Model answer text in transcript segments."
+      },
+      "label": {
+        "displayName": "Studio Label",
+        "purpose": "Tally, speaker tags, header, buttons, settings; uppercase tracked."
+      },
+      "timecode": {
+        "displayName": "Timecode",
+        "purpose": "Every measured number: timecodes, latency, counts, setting values."
+      }
+    },
+    "shadows": [
+      {
+        "name": "overlay-card",
+        "value": "0 10px 30px rgba(0,0,0,0.35)",
+        "purpose": "Slate card over the set."
+      },
+      {
+        "name": "tally-live",
+        "value": "0 6px 18px rgba(0,0,0,0.45)",
+        "purpose": "Tally plate while ON AIR."
+      },
+      {
+        "name": "desk-lip",
+        "value": "0 -10px 30px rgba(0,0,0,0.25)",
+        "purpose": "Desk casting upward onto the transcript."
+      },
+      {
+        "name": "send-key",
+        "value": "0 4px 12px rgba(0,0,0,0.35)",
+        "purpose": "The raised send button."
+      },
+      {
+        "name": "lamp-halo",
+        "value": "0 0 0 3px rgba(123,182,97,0.2)",
+        "purpose": "Lit lamp halo; colour follows the lamp (green, red, near-white) and the amber mic-well focus ring at 0.18."
+      },
+      {
+        "name": "title-lift",
+        "value": "text-shadow: 0 2px 24px rgba(0,0,0,0.55)",
+        "purpose": "Show title over the 3D scene."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Every UI transition."
+      },
+      {
+        "name": "hover",
+        "value": "200ms",
+        "purpose": "Buttons, cue cards, mic-well focus."
+      },
+      {
+        "name": "tally",
+        "value": "400ms",
+        "purpose": "Tally plate going on and off air."
+      },
+      {
+        "name": "segment-in",
+        "value": "520ms rise 10px",
+        "purpose": "New transcript segment entering."
+      },
+      {
+        "name": "blink",
+        "value": "steps(2) 0.9s caret, 1.1s tally",
+        "purpose": "Typing caret and thinking tally lamp."
+      },
+      {
+        "name": "mobile-stage",
+        "value": "500ms grid-template-rows",
+        "purpose": "Set band shrinking from 36svh to 27svh once a transcript exists."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "1ms",
+        "purpose": "All animations and transitions collapse under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "narrow",
+        "value": "420px"
+      }
+    ],
+    "scene": {
+      "renderer": "ACESFilmic tone mapping, exposure 1.05, PCF soft shadows",
+      "fog": "#17130f, 6 to 11",
+      "materials": {
+        "foam": "#2b2119",
+        "skin": "#c99a7c",
+        "hair": "#3a2a1f",
+        "jacket": "#2a2b31",
+        "shirt": "#0f1013",
+        "lapel": "#2b2e36",
+        "deskEdge": "#6e4429",
+        "deskGrainBase": "#4a2f1e",
+        "micMetal": "#2a2a2c"
+      },
+      "lights": {
+        "hemisphere": "#ffdcb4 / #120c08 @0.35",
+        "key": "spot #ffc68a @38, upper left, shadows",
+        "rim": "directional #ffa36e @2.8",
+        "back": "spot #e6dccd @20, narrow cone aimed at head height",
+        "fill": "directional #9fb2d0 @0.35",
+        "wash": "point #ffb070 @4 on foam",
+        "tally": "point #ff3a28, 0 at rest, pulses while live"
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Send Button",
+      "kind": "button",
+      "refersTo": "button-send",
+      "description": "The one raised amber key on the desk; sends the question.",
+      "html": "<button class=\"ds-send\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h13M13 6l6 6-6 6\"/></svg><span>Ask</span></button>",
+      "css": ".ds-send{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 24px 0 16px;border:0;border-radius:7px;background:var(--amber,#e0a24a);color:#1b130b;font-family:var(--display,'Barlow Condensed','Arial Narrow',sans-serif);font-weight:800;font-size:19px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.35);transition:background 200ms cubic-bezier(.16,1,.3,1),transform 150ms cubic-bezier(.16,1,.3,1)}.ds-send svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.ds-send:hover{background:#ecb562}.ds-send:active{transform:translateY(1px)}.ds-send:focus-visible{outline:2px solid #e0a24a;outline-offset:3px}.ds-send:disabled{background:#6b5236;color:#e9d9c1;box-shadow:none;cursor:progress}"
+    },
+    {
+      "name": "Chip Button",
+      "kind": "button",
+      "refersTo": "button-chip",
+      "description": "Small outlined hardware key for copy and retry under a segment.",
+      "html": "<button class=\"ds-chip\">Copy</button>",
+      "css": ".ds-chip{padding:2px 10px;border:1px solid #3b3029;border-radius:4px;background:transparent;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#cdbfab;cursor:pointer}.ds-chip:hover{border-color:#b98439;color:#efe6d8}.ds-chip:focus-visible{outline:2px solid #e0a24a;outline-offset:3px}"
+    },
+    {
+      "name": "Mic Line",
+      "kind": "input",
+      "refersTo": "mic-line",
+      "description": "Recessed well in the walnut desk holding the question field.",
+      "html": "<div class=\"ds-desk\"><div class=\"ds-mic\"><textarea rows=\"2\" placeholder=\"Ask your question…\"></textarea></div></div>",
+      "css": ".ds-desk{padding:16px 24px;background:repeating-linear-gradient(178deg,rgba(20,10,4,.18) 0 2px,transparent 2px 9px,rgba(150,100,60,.07) 9px 10px,transparent 10px 17px),linear-gradient(180deg,#3b2a1d 0%,#3a2a1e 100%)}.ds-mic{display:flex;padding:8px;border:1px solid #5a4434;border-radius:10px;background:#1a140f;transition:border-color 200ms,box-shadow 200ms}.ds-mic:focus-within{border-color:#e0a24a;box-shadow:0 0 0 3px rgba(224,162,74,.18)}.ds-mic textarea{flex:1;min-height:52px;padding:8px 12px;border:0;background:transparent;resize:none;font:17px/1.5 Literata,Georgia,serif;color:#efe6d8;caret-color:#e0a24a;outline:none}.ds-mic textarea::placeholder{color:#9a8a75;font-style:italic}"
+    },
+    {
+      "name": "Rail Header",
+      "kind": "nav",
+      "refersTo": "rail-head",
+      "description": "Feed lamp, status and the model link across the top of the rail.",
+      "html": "<header class=\"ds-head\"><span class=\"ds-feed\"><i></i>Studio connected</span><a href=\"#\">LFM2.5 1.2B · Q4_K_M</a></header>",
+      "css": ".ds-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;background:#1d1813;border-bottom:1px solid #3b3029;font:500 15px/1.2 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#cdbfab}.ds-feed{display:inline-flex;align-items:center;gap:8px}.ds-feed i{width:8px;height:8px;border-radius:50%;background:#7bb661;box-shadow:0 0 0 3px rgba(123,182,97,.2)}.ds-head a{color:#e0a24a;text-decoration:underline;text-decoration-color:rgba(224,162,74,.4);text-underline-offset:4px}.ds-head a:hover{text-decoration-color:#e0a24a}.ds-head a:focus-visible{outline:2px solid #e0a24a;outline-offset:3px}"
+    },
+    {
+      "name": "Cue Card",
+      "kind": "chip",
+      "refersTo": "cue-card",
+      "description": "Example question card in the empty transcript.",
+      "html": "<button class=\"ds-cue\">Why go to Mars at all?</button>",
+      "css": ".ds-cue{width:100%;text-align:left;padding:12px 16px;border:1px solid #3b3029;border-radius:6px;background:#241d17;font:italic 16px/1.6 Literata,Georgia,serif;color:#efe6d8;cursor:pointer;transition:background 200ms cubic-bezier(.16,1,.3,1),border-color 200ms,transform 200ms cubic-bezier(.16,1,.3,1)}.ds-cue:hover{background:#2c231c;border-color:#b98439;transform:translateX(3px)}.ds-cue:focus-visible{outline:2px solid #e0a24a;outline-offset:3px}"
+    },
+    {
+      "name": "Tally Lamp",
+      "kind": "custom",
+      "refersTo": "tally",
+      "description": "Standby plate that turns ON AIR red while the model is live.",
+      "html": "<div class=\"ds-tally\"><span></span>Standby</div> <div class=\"ds-tally ds-live\"><span></span>On air</div>",
+      "css": ".ds-tally{display:inline-flex;align-items:center;gap:12px;padding:8px 16px 8px 12px;border:1px solid #4a3a2f;border-radius:6px;background:rgba(23,19,15,.72);font:700 15px/1.2 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#cdbfab;transition:background 400ms cubic-bezier(.16,1,.3,1)}.ds-tally span{width:12px;height:12px;border-radius:50%;background:#4d1a14;box-shadow:inset 0 1px 2px rgba(0,0,0,.6)}.ds-tally.ds-live{background:#d23a2c;border-color:#ff5a43;color:#fff4ee;box-shadow:0 6px 18px rgba(0,0,0,.45)}.ds-tally.ds-live span{background:#fff1e8;box-shadow:0 0 0 3px rgba(255,241,232,.25)}"
+    },
+    {
+      "name": "Transcript Segment",
+      "kind": "card",
+      "refersTo": "seg",
+      "description": "A recorded answer: speaker tag, timecode, text, and real latency.",
+      "html": "<article class=\"ds-seg\"><div class=\"ds-meta\"><span>Elon-style answer</span><span class=\"ds-tc\">00:00:02</span></div><p>It's got a lot of potential. It's a spaceport, and it's got to be a base.</p><div class=\"ds-foot\">74.0 s on CPU · 57 words</div></article>",
+      "css": ".ds-seg{padding:24px;background:#1d1813;color:#efe6d8}.ds-meta{display:flex;align-items:baseline;gap:12px;margin-bottom:8px;font:700 14px/1.2 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e0a24a}.ds-tc,.ds-foot{font:500 12px/1.4 'JetBrains Mono',ui-monospace,monospace;letter-spacing:0;color:#a79680;font-variant-numeric:tabular-nums}.ds-seg p{margin:0;font:18px/1.62 Literata,Georgia,serif;max-width:62ch}.ds-foot{margin-top:12px}"
+    },
+    {
+      "name": "VU Meter",
+      "kind": "custom",
+      "refersTo": "vu-bar",
+      "description": "Segmented level meter on the slate, driven by the scene.",
+      "html": "<div class=\"ds-vu\" style=\"--level:.7\"></div>",
+      "css": ".ds-vu{position:relative;width:200px;height:10px;border-radius:2px;background:repeating-linear-gradient(90deg,#2f261f 0 7px,transparent 7px 10px);overflow:hidden}.ds-vu::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 7px,#17130f 7px 10px),linear-gradient(90deg,#7bb661 0 62%,#e0a24a 62% 84%,#ff5a43 84%);clip-path:inset(0 calc((1 - var(--level)) * 100%) 0 0)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Podcast Studio, Live",
+    "overview": "The page is a working broadcast set, not an app shell. The visitor sits across a walnut desk from a stylized founder bust, in a warm espresso-black room lined with acoustic foam and lit by one tungsten key. Every answer is a recorded segment: speaker tag, timecode, the words, and the real CPU latency underneath. The set carries the mood; the transcript rail carries the reading.\n\nDensity is low on the set and editorial in the rail. Color is almost entirely warm darks and paper cream; tungsten amber is the working accent, and ON AIR red appears only while the model is live. Studio hardware is rendered literally where it earns its place: a tally lamp with a lit label, a segmented VU meter, a walnut desk with grain, a recessed mic well. Motion is a slow tungsten drift at rest with one orchestrated on-air sequence per question.\n\nThe figure is an original stylized bust, deliberately faceted and low-poly, and never a likeness of a real person. The required imitation disclaimer is part of the show slate, not a footnote.",
+    "keyCharacteristics": [
+      "Two-zone studio: a full-height 3D set (58%) beside a transcript rail (42%); stacked on mobile.",
+      "Warm darks only; no cool grey surfaces anywhere in the UI chrome.",
+      "Condensed broadcast grotesk for everything spoken by the studio, a reading serif for everything spoken by people, mono for anything measured.",
+      "Live state is signalled by hardware (tally, VU, lamp), never by a toast or spinner.",
+      "Soft, ambient shadows; no hard offsets."
+    ],
+    "rules": [
+      {
+        "name": "The Tally Rule",
+        "body": "ON AIR red appears only while a request is live (thinking or talking), or to mark a fault or an offline feed. At rest the tally lamp is an unlit dark red (`#4d1a14`), not red.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tungsten Rule",
+        "body": "Amber is the only accent with an action role. A second interactive accent colour is not part of this world.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Condensed uppercase belongs to the studio; serif belongs to people. Questions and answers are never set in the display face, and labels are never set in the serif.",
+        "section": "typography"
+      },
+      {
+        "name": "The Measured Mono Rule",
+        "body": "Every number that was measured or counted (time, latency, words, characters, setting values) is mono with tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft Studio Rule",
+        "body": "Shadows are blurred and ambient, as light in a room falls. No hard offset shadows.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** reserve ON AIR red for live, fault and offline states; leave the tally lamp unlit (`#4d1a14`) at rest.",
+      "**Do** set every measured number in JetBrains Mono with tabular numerals, and show real latency on each answer.",
+      "**Do** keep the imitation disclaimer visible on the set at every breakpoint, with \"Unofficial imitation.\" in bold `paper`.",
+      "**Do** express live state through studio hardware: tally, VU level, figure motion, caret.",
+      "**Do** keep shadows soft and ambient, and keep the 3D set faceted and flat-shaded.",
+      "**Do** collapse all animation to near-instant under `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "**Don't** model the figure on a real person's likeness; it stays an original stylized bust.",
+      "**Don't** set questions or answers in the condensed display face, or labels in the serif.",
+      "**Don't** introduce cool grey surfaces or a second accent colour into the UI chrome; the cool blues live only in the 3D back and fill lights.",
+      "**Don't** use hard offset shadows.",
+      "**Don't** fall back to chat bubbles; exchanges are transcript segments with speaker tags and timecodes."
+    ]
+  }
+}

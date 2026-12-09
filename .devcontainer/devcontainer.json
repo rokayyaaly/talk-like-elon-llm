@@ -1,0 +1,26 @@
+{
+  "name": "Talk Like Elon",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "4gb"
+  },
+  "postCreateCommand": "pip install --upgrade pip && pip install -r requirements.txt && python -c \"from app.main import download_model; print(download_model())\"",
+  "forwardPorts": [
+    8000
+  ],
+  "portsAttributes": {
+    "8000": {
+      "label": "Talk Like Elon",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  },
+  "postAttachCommand": "uvicorn app.main:app --host 0.0.0.0 --port 8000"
+}

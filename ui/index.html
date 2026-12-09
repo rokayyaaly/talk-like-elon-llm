@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Talk Like Elon</title>
+  <meta name="description" content="Ask a fine-tuned 1.2B model questions and get answers in Elon Musk's interview style. An unofficial imitation, running on CPU.">
+  <meta name="theme-color" content="#17130f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body data-state="idle">
+  <div class="studio">
+    <section class="set" aria-label="Studio set">
+      <canvas id="stage" aria-hidden="true"></canvas>
+
+      <div class="tally" role="status" aria-live="polite">
+        <span class="tally-lamp" aria-hidden="true"></span>
+        <span class="tally-text" id="tally-text">Standby</span>
+      </div>
+
+      <div class="slate">
+        <h1 class="show-title">Talk Like <br>Elon</h1>
+        <div class="slate-card">
+          <p class="show-line">A 1.2B model fine-tuned on 1,278 interview answers, running on a CPU.</p>
+          <div class="vu" aria-hidden="true">
+            <span class="vu-label">VU</span>
+            <span class="vu-bar" id="vu"></span>
+          </div>
+          <p class="disclaimer">
+            <strong>Unofficial imitation.</strong> Answers copy his style and can contain claims he never made.
+            Don't present them as his real words.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="rail" aria-label="Interview">
+      <header class="rail-head">
+        <div class="feed">
+          <span class="feed-lamp" id="feed-lamp" aria-hidden="true"></span>
+          <span id="feed-text">Connecting…</span>
+        </div>
+        <a class="model-link" id="model-link" href="https://huggingface.co/bassatbassat/elon-lfm2.5-1.2b" target="_blank" rel="noopener">LFM2.5 1.2B · Q4_K_M</a>
+      </header>
+
+      <ol class="transcript" id="transcript" aria-live="polite" aria-label="Transcript">
+        <li class="cue" id="cue">
+          <p class="cue-title">Nothing recorded yet.</p>
+          <p class="cue-text">Ask anything an interviewer would. Each question is answered on its own, with no memory of earlier ones. Answers take a few seconds on CPU.</p>
+          <ul class="cue-cards" aria-label="Example questions">
+            <li><button type="button" class="cue-card">Why go to Mars at all?</button></li>
+            <li><button type="button" class="cue-card">How do you think about first principles?</button></li>
+            <li><button type="button" class="cue-card">What worries you about artificial intelligence?</button></li>
+            <li><button type="button" class="cue-card">Why is manufacturing so hard?</button></li>
+          </ul>
+        </li>
+      </ol>
+
+      <form class="desk" id="desk" novalidate>
+        <label class="sr-only" for="question">Your question</label>
+        <div class="mic-line">
+          <textarea id="question" name="question" rows="2" maxlength="2000" placeholder="Ask your question…" autocomplete="off" required></textarea>
+          <button class="send" id="send" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            <span id="send-label">Ask</span>
+          </button>
+        </div>
+        <div class="desk-foot">
+          <details class="settings">
+            <summary>Settings</summary>
+            <div class="settings-body">
+              <label class="field">
+                <span class="field-name">Temperature <output id="temp-out" for="temperature">0.7</output></span>
+                <input type="range" id="temperature" min="0" max="1.5" step="0.05" value="0.7">
+                <span class="field-hint">0 always gives the same answer; higher is looser.</span>
+              </label>
+              <label class="field">
+                <span class="field-name">Max length <output id="tokens-out" for="max-tokens">256</output> tokens</span>
+                <input type="range" id="max-tokens" min="32" max="512" step="16" value="256">
+              </label>
+              <label class="field field-seed">
+                <span class="field-name">Seed</span>
+                <input type="number" id="seed" inputmode="numeric" step="1" placeholder="Random">
+              </label>
+            </div>
+          </details>
+          <span class="count" id="count"><span id="count-n">0</span> / 2000</span>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
