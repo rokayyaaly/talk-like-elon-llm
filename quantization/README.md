@@ -72,13 +72,18 @@ answer quality or stylistic superiority.
 
 ## Deployment Configuration
 
-HF_REPO_ID = bassatbassat/elon-lfm2.5-1.2b
+HF_REPO_ID = Yarahossam3077/elon-lfm2.5-1.2b (V2; same file as bassatbassat/elon-lfm2.5-1.2b, SHA-256 verified)
+
+HF_REVISION = 2425247023a487954a18861f1a8140b04d8c296b
 
 GGUF_FILENAME = elon-lfm2.5-1.2b.Q4_K_M.gguf
 
 BASE_MODEL = unsloth/LFM2.5-1.2B-Instruct
 
 QUANTIZATION = Q4_K_M
+
+Decoding (from the V2 benchmark): top_p 0.9, top_k 0, repeat_penalty 1.15.
+These values live in app/config.py.
 
 ## Reproduction
 

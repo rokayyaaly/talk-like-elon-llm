@@ -4,6 +4,7 @@ Run from the repository root:
     uvicorn app.main:app --host 0.0.0.0 --port 8000
 """
 
+import hashlib
 import threading
 import time
 from contextlib import asynccontextmanager
@@ -27,7 +28,20 @@ model_lock = threading.Lock()
 
 def download_model() -> str:
     """Return the local path of the GGUF file, downloading it from Hugging Face if needed."""
-    return hf_hub_download(repo_id=config.HF_REPO_ID, filename=config.GGUF_FILENAME)
+    path = hf_hub_download(
+        repo_id=config.HF_REPO_ID, filename=config.GGUF_FILENAME, revision=config.HF_REVISION
+    )
+    if config.GGUF_SHA256:
+        digest = hashlib.sha256()
+        with open(path, "rb") as f:
+            for chunk in iter(lambda: f.read(1 << 20), b""):
+                digest.update(chunk)
+        if digest.hexdigest() != config.GGUF_SHA256:
+            raise RuntimeError(
+                f"{config.GGUF_FILENAME} does not match the benchmarked V2 model "
+                f"(sha256 {digest.hexdigest()}, expected {config.GGUF_SHA256})"
+            )
+    return path
 
 
 @asynccontextmanager
@@ -47,7 +61,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="Talk Like Elon",
     description=(
-        "Answers questions in the style of Elon Musk with a fine-tuned, Q4_K_M-quantized model. "
+        "Answers questions in the style of Elon Musk with a fine-tuned, Q4_K_M-quantized model (LFM2.5 1.2B V2). "
         "Unofficial imitation: answers can contain claims he never made."
     ),
     version="1.0.0",
@@ -91,6 +105,8 @@ class ChatResponse(BaseModel):
 class HealthResponse(BaseModel):
     status: str
     model: str
+    model_version: str
+    revision: str
     base_model: str
     quantization: str
 
@@ -100,6 +116,8 @@ def health() -> HealthResponse:
     return HealthResponse(
         status="ok",
         model=config.HF_REPO_ID,
+        model_version=config.MODEL_VERSION,
+        revision=config.HF_REVISION,
         base_model=config.BASE_MODEL,
         quantization=config.QUANTIZATION,
     )

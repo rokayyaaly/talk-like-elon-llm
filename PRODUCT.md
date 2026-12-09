@@ -43,7 +43,7 @@ A small model that runs on a CPU and was fine-tuned on 1,278 real interview Q&A 
 ## Evidence on Hand
 
 - Evaluation numbers in README.md (ROUGE-L, BERTScore, loop rates) and quantization numbers in `quantization/README.md`.
-- Model links: `bassatbassat/elon-lfm2.5-1.2b` and its LoRA repo.
+- Model links: `Yarahossam3077/elon-lfm2.5-1.2b` (V2, the Part 4 benchmarked copy of `bassatbassat/elon-lfm2.5-1.2b`) and the LoRA repo `bassatbassat/elon-lfm2.5-1.2b-lora`.
 - No testimonials, users or press exist. Do not invent any.
 
 ## Product Principles

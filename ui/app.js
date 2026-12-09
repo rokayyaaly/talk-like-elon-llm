@@ -46,8 +46,11 @@ async function checkHealth() {
     els.feedLamp.dataset.ok = "true";
     els.feedText.textContent = "Studio connected";
     const name = h.model?.split("/").pop() ?? "model";
-    els.modelLink.textContent = `${name} · ${h.quantization}`;
-    els.modelLink.href = `https://huggingface.co/${h.model}`;
+    const version = h.model_version ? ` ${h.model_version.toUpperCase()}` : "";
+    els.modelLink.textContent = `${name}${version} · ${h.quantization}`;
+    els.modelLink.href = h.revision
+      ? `https://huggingface.co/${h.model}/tree/${h.revision}`
+      : `https://huggingface.co/${h.model}`;
     return true;
   } catch {
     els.feedLamp.dataset.ok = "false";
