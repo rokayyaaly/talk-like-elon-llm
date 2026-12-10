@@ -160,8 +160,11 @@ All runs were executed on Kaggle (GPU). The Hugging Face token is read from the 
 ## Status
 
 - Part 1 (dataset): `data/elon_qa.json`
-- Part 2 (modelling): done. Two models trained, evaluated, exported to GGUF, and published.
-- Still to do: API (`app/`), web UI (`ui/`), `requirements.txt`, `.devcontainer/`, `report.pdf`.
+- Part 2 (modelling): done. Two models trained, evaluated, exported to GGUF, and published. The run with outputs is `notebook.ipynb` at the repository root.
+- Part 4 (quantization): V2 benchmark in `quantization/results_v2.json`. LFM2.5 V2 is the model the API serves.
+- Part 5 (service): `app/main.py`, `app/config.py`, `requirements.txt`, `.devcontainer/devcontainer.json`
+- Part 6 (interface): `ui/`
+- Report: `report.pdf`
 
 
 ## Part 4 - Published Quantized Models

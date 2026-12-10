@@ -1,3 +1,12 @@
+<!--
+How to run:
+1. From the repository root: pip install -r requirements.txt
+2. Start the API: uvicorn app.main:app --host 0.0.0.0 --port 8000
+   In GitHub Codespaces this happens on attach (.devcontainer/devcontainer.json). Make port 8000 public.
+3. Open http://localhost:8000 (or the Codespaces URL for port 8000). This page is served at /.
+4. If this page is opened from another host, add ?api=https://<codespace>-8000.app.github.dev
+   The page remembers that address. Temperature, max tokens and an optional seed are in Settings.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
